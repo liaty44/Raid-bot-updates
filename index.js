@@ -74,7 +74,7 @@ brand: 'vanilla'
 activeBots.push(bot);
 
 bot.on('spawn', () => {
-const successMsg = [+] Bot **${username}** successfully server par join ho gaya hai!`;
+const successMsg = `Bot **${username}** successfully server par join ho gaya hai!`;
 console.log(successMsg);
 sendWebhook('🟢 Bot Connected', successMsg, 3066993).catch(() => {});
 
