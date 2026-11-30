@@ -88,7 +88,7 @@ bot.chat(`/register ${PASSWORD}`);
 }, 2000);
 }, 3000);
 
-// Anti-Bot bypass movement (5s walk/jump -> 3s stop)
+// Anti-Bot bypass movement (6s walk/jump -> 3s stop)
 function startMovement() {
 if (!isRunning) return;
 bot.setControlState('forward', true);
@@ -147,7 +147,7 @@ cleanupAndReplace(bot);
 });
 
 bot.on('error', (err) => {
-const errorMsg = [-] Bot **${username}** Connection/Server Error: ${err.message};
+const errorMsg = `Bot ${username} Error: ${err.message}`;
 console.log(errorMsg);
 sendWebhook('⚠️ Bot Error / Offline', errorMsg, 15158332).catch(() => {});
 cleanupAndReplace(bot);
