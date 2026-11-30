@@ -162,7 +162,7 @@ activeBots.splice(idx, 1);
 }
 
 if (isRunning) {
-console.log([!] Connection lost. 5 seconds mein reconnect try hoga.);
+console.log('[!] Connection lost.');
 setTimeout(() => {
 if (isRunning) {
 spawnSingleBot();
@@ -178,7 +178,7 @@ if (!isRunning) return;
 
 if (activeBots.length < TOTAL_BOTS) {
 const needed = TOTAL_BOTS - activeBots.length;
-console.log([*] Server online check: ${needed} bots ko dubara join karwaya ja raha hai...`);
+console.log(`Server check: ${needed} items pending.`);
 for (let i = 0; i < needed; i++) {
 setTimeout(() => {
 spawnSingleBot();
@@ -190,7 +190,11 @@ spawnSingleBot();
 
 // Initial Launch
 function startRaidBots() {
-console.log([*]${TOTAL_BOTS} bots ko auto-spawn aur continuous monitor par lagaya ja raha hai...); sendWebhook('🚀 Raid Bot Service Started',Target Server: ` {SERVER_PORT}`. Bots are continuously trying to connect/stay online.`, 3447003).catch(() => {});
+console.log(`[START] Service starting...`); sendWebhook(
+    '🚀 Service Started',
+    `Target server port: ${PORT}`,
+    3447003
+);
 
 for (let i = 0; i < TOTAL_BOTS; i++) {
 setTimeout(() => {
