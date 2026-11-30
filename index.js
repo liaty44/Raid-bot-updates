@@ -1,7 +1,7 @@
 const express = require('express');
 const mineflayer = require('mineflayer');
 
-// Render Web Service Uptime
+// Web Uptime
 const app = express();
 const PORT = process.env.PORT || 8080;
 
@@ -19,8 +19,8 @@ const PASSWORD = process.env.BOT_PASSWORD || 'RaidPass123';
 const BASE_BOT_NAME = process.env.BOT_NAME || 'RaidBot';
 const WEBHOOK_URL = process.env.WEBHOOK_URL || ''; // Discord Webhook URL
 
-const TOTAL_BOTS = 100;
-const MESSAGE_LIMIT = 120;
+const TOTAL_BOTS = 120;
+const MESSAGE_LIMIT = 400;
 const MESSAGE_INTERVAL = 3000;
 const COOLDOWN_TIME = 5 * 60 * 1000;
 
@@ -117,7 +117,7 @@ return;
 }
 
 if (messageCount >= MESSAGE_LIMIT) {
-const limitMsg = [*] Bot **${username}** ne 120 messages bhej diye hain. 5 min cooldown shuru...`;
+const limitMsg = [*] Bot **${username}** ne 400 messages bhej diye hain. 5 min cooldown shuru...`;
 console.log(limitMsg);
 sendWebhook('⏳ Cooldown Active', limitMsg, 16776960).catch(() => {});
 clearInterval(spamInterval);
@@ -130,7 +130,7 @@ messageCount = 0;
 return;
 }
 
-bot.chat('Your Mom Fukxed by SpikeXHub | #10 on Top Baby');
+bot.chat('Your Mom Fukxed by SpikeXHub | #10 on Top Baby Dont Forgot Your admin old blakyXplays ahhahah');
 messageCount++;
 console.log([💬] (${username}) Message sent: DDOS RAIDED BY UNKNOW ( {MESSAGE_LIMIT})`);
 }, MESSAGE_INTERVAL);
