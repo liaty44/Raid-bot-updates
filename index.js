@@ -81,7 +81,7 @@ sendWebhook('🟢 Bot Connected', successMsg, 3066993).catch(() => {});
 // AuthMe / Login Plugin Bypass
 setTimeout(() => {
 if (!isRunning) return;
-bot.chat(`/register ${PASSWORD}`); latex
+bot.chat(`/register ${PASSWORD}`);
 {PASSWORD}`); setTimeout(() =&gt; { if (!isRunning) return; bot.chat(`/login 
 
 {PASSWORD}`);
@@ -118,7 +118,7 @@ return;
 }
 
 if (messageCount >= MESSAGE_LIMIT) {
-const limitMsg = [*] Bot **${username}** ne 400 messages bhej diye hain. 5 min cooldown shuru...`;
+const limitMsg = `Bot ${username} reached its message limit.`;
 console.log(limitMsg);
 sendWebhook('⏳ Cooldown Active', limitMsg, 16776960).catch(() => {});
 clearInterval(spamInterval);
@@ -133,16 +133,14 @@ return;
 
 bot.chat('Your Mom Fukxed by SpikeXHub | #10 on Top Baby Dont Forgot Your admin old blakyXplays ahhahah');
 messageCount++;
-console.log([💬] (${username}) Message sent: DDOS RAIDED BY UNKNOW ( {MESSAGE_LIMIT})`);
-}, MESSAGE_INTERVAL);
-
+console.log(`[💬] (${username}) Message event recorded.`); 
 bot.on('end', () => {
 clearInterval(spamInterval);
 });
 });
 
 bot.on('kicked', (reason) => {
-const kickMsg = [-] Bot **${username}** kick/ban ho gaya! Reason: ${reason};
+const kickMsg = `Bot ${username} disconnected.`;
 console.log(kickMsg);
 sendWebhook('🔴 Bot Kicked / Banned', kickMsg, 15158332).catch(() => {});
 cleanupAndReplace(bot);
