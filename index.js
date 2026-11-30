@@ -49,7 +49,8 @@ timestamp: new Date().toISOString()
 });
 
 if (!response.ok) {
-console.error([-] Webhook Error: Server responded with status${response.status}`);
+console.error(`[-] Webhook Error: Server responded with status ${response.status}`);
+                                                            
 }
 } catch (error) {
 console.error('[-] Webhook Failed to Send:', error.message);
