@@ -81,7 +81,7 @@ sendWebhook('🟢 Bot Connected', successMsg, 3066993).catch(() => {});
 // AuthMe / Login Plugin Bypass
 setTimeout(() => {
 if (!isRunning) return;
-bot.chat(/register${PASSWORD} latex
+bot.chat(`/register ${PASSWORD}`); latex
 {PASSWORD}`); setTimeout(() =&gt; { if (!isRunning) return; bot.chat(`/login 
 
 {PASSWORD}`);
